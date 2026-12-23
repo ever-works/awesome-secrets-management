@@ -9,7 +9,7 @@ A curated directory of secrets managers, key vaults and secret-scanning tools.
 - [Kubernetes Secrets (5)](#kubernetes-secrets)
 - [Open Source Vaults (4)](#open-source-vaults)
 - [Secret Scanning (5)](#secret-scanning)
-- [Secrets Managers (20)](#secrets-managers)
+- [Secrets Managers (21)](#secrets-managers)
 
 
 ## Cloud Secret Stores & KMS
@@ -72,6 +72,7 @@ A curated directory of secrets managers, key vaults and secret-scanning tools.
 - [SimpleK](https://www.simplek.com) - SimpleK is a key management software that provides a security solution for growing businesses. It offers check-in/check-out, master key management, API integration, encryption, data security, and whitelisting/blacklisting features. The product is tailored for startups, SMBs, mid-market, and enterprises. ([Read more](/details/simplek.md)) `Key Management` `Encryption` `Access Control`
 - [Smartcrypt](https://www.pkware.com) - Smartcrypt by PKWARE is an end-to-end key management and data security platform offering encryption, file sharing, incident response, threat detection, email security, mobile security, and network security capabilities. It is tailored for startups, SMBs, mid-market, and enterprises. Pricing is not publicly listed; contact the vendor for details. ([Read more](/details/smartcrypt.md)) `Encryption` `Enterprise` `Paid`
 - [SSH Tectia Key Management](https://www.ssh.com) - SSH Tectia is a key management system software providing world-class security for enterprises. It offers master key management, automatic access controls, scheduling, asset tracking, overdue tracking, and database security solutions. Positioned for startups, SMBs, mid-market, and enterprises. ([Read more](/details/ssh-tectia-[redacted secret].md)) `Enterprise` `Database Security` `Self Hosted`
+- [trstctl](https://github.com/ctlplne/trstctl) - Issues time-limited database credentials to workloads and manages lease renewal and revocation. ([Read more](/details/trstctl.md)) `Self Hosted` `Dynamic Secrets` `Freemium`
 
 
 ## ™️ Legal
